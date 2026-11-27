@@ -1,4 +1,4 @@
-name: Publish demo images to ECR (manual only)
+name: ECR Publish
 on:
   workflow_dispatch:
     inputs:

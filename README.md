@@ -10,13 +10,13 @@ A full-stack EdTech platform combining skill-aware course recommendations, perso
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-Recommendations-F7931E?logo=scikitlearn&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-Explanations-EA580C)
+![Groq](https://img.shields.io/badge/Groq-LLM-F55036?style=flat)
 ![MLflow](https://img.shields.io/badge/MLflow-Tracking-0194E2?logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Cloud_Architecture-FF9900)
+![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat)
 
 **[Features](#what-it-does) · [Cloud Architecture](#system-architecture) · [Quickstart](#how-to-run-the-code) · [Evaluation](#evaluation--verification) · [Demo](#end-to-end-demonstration) · [Repository](#repository-structure)**
 
@@ -115,11 +115,15 @@ Use private database connectivity, TLS, IAM roles and secret injection for AWS. 
 
 ## End-to-end demonstration
 
-1. Select Maya (AI Engineer) or Jordan (Cloud Engineer) and compare their personalized recommendations and career paths.
-2. Record an updated Statistics assessment for Maya and observe Machine Learning Fundamentals become eligible when its prerequisite is satisfied.
-3. Purchase an eligible course using simulated checkout; review the learning library, purchase history and progress.
-4. Open the owner portal to inspect updated sales, revenue, course performance and recommendation attribution.
-5. Review offline recommendation quality in the engineering dashboard and the MLflow experiment.
+Explore SkillTrellis through the following product demonstrations
+and technical walkthroughs.
+
+| Demo | Description | Watch |
+|---|---|---|
+| End-to-End Product Demo | Student portal, personalized learning and owner dashboard | [▶ Watch Demo](IDEO_1_URL) |
+| Personalized Recommendation Engine | Skill-gap scoring, prerequisite filtering and adaptive recommendations | [▶ Watch Demo](VIDEO_2_URL) |
+| From Recommendations to Revenue | Course purchasing, revenue tracking and business analytics | [▶ Watch Demo](VIDEO_3_URL) |
+| ML, MLOps & AWS Architecture | Model training, evaluation, MLflow and cloud architecture | [▶ Watch Demo](VIDEO_4_URL) |
 
 ## Evaluation & verification
 
