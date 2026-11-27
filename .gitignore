@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+*.egg-info/
+# Local persistent data, secrets
+.env
+.env.*
+!.env.example
+!frontend/.env.local.example
+*.db
+*.db-journal
+# Node / Next
+node_modules/
+.next/
+*.tsbuildinfo
+npm-debug.log*
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# source datasets and trained model artifacts (not for redistribution)
+backend/data/external/**
+!backend/data/external/.gitkeep
+backend/models/*.joblib
+backend/models/*.manifest.json
+backend/reports/cf_*.json
+# Optional MLOps local storage (never commit tracking DB or artifacts)
+mlruns/
+mlartifacts/
+*.db-*
+
+# Additional database files
+*.sqlite
+*.sqlite3
+*.pkl
+
+# Build outputs
+out/
+dist/
+build/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local environments
+venv/

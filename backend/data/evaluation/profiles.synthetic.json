@@ -1,0 +1,590 @@
+[
+  {
+    "learner_id": "ai-01",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 79,
+      "statistics": 26,
+      "sql": 21,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-02",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 80,
+      "statistics": 27,
+      "sql": 22,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-03",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 81,
+      "statistics": 28,
+      "sql": 23,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-04",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 82,
+      "statistics": 29,
+      "sql": 24,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-05",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 83,
+      "statistics": 30,
+      "sql": 25,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-06",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 84,
+      "statistics": 31,
+      "sql": 26,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-07",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 85,
+      "statistics": 32,
+      "sql": 27,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-08",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 78,
+      "statistics": 33,
+      "sql": 28,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-09",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 79,
+      "statistics": 34,
+      "sql": 29,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-10",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 80,
+      "statistics": 35,
+      "sql": 30,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-11",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 81,
+      "statistics": 36,
+      "sql": 31,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "ai-12",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "AI Engineer machine learning Python statistics data science SQL LLM",
+    "initial_skills": {
+      "python": 82,
+      "statistics": 37,
+      "sql": 20,
+      "machine learning": 10,
+      "pandas": 10,
+      "llm": 20
+    },
+    "recent_topics": [
+      "python",
+      "machine learning"
+    ]
+  },
+  {
+    "learner_id": "cloud-01",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 76,
+      "networking": 69,
+      "cloud": 21,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-02",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 77,
+      "networking": 70,
+      "cloud": 22,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-03",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 78,
+      "networking": 71,
+      "cloud": 23,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-04",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 79,
+      "networking": 72,
+      "cloud": 24,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-05",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 80,
+      "networking": 73,
+      "cloud": 25,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-06",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 81,
+      "networking": 74,
+      "cloud": 26,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-07",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 82,
+      "networking": 75,
+      "cloud": 27,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-08",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 83,
+      "networking": 76,
+      "cloud": 28,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-09",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 84,
+      "networking": 68,
+      "cloud": 29,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-10",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 75,
+      "networking": 69,
+      "cloud": 30,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-11",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 76,
+      "networking": 70,
+      "cloud": 31,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "cloud-12",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Cloud Engineer AWS Linux networking containers DevOps infrastructure",
+    "initial_skills": {
+      "linux": 77,
+      "networking": 71,
+      "cloud": 32,
+      "aws": 12,
+      "docker": 20,
+      "devops": 5
+    },
+    "recent_topics": [
+      "cloud computing"
+    ]
+  },
+  {
+    "learner_id": "backend-01",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 73,
+      "sql": 26,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-02",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 74,
+      "sql": 27,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-03",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 75,
+      "sql": 28,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-04",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 76,
+      "sql": 29,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-05",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 77,
+      "sql": 30,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-06",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 78,
+      "sql": 31,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-07",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 79,
+      "sql": 32,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-08",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 80,
+      "sql": 33,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-09",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 81,
+      "sql": 34,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-10",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 72,
+      "sql": 35,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-11",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 73,
+      "sql": 36,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  },
+  {
+    "learner_id": "backend-12",
+    "created_at": "2026-01-03T10:00:00Z",
+    "goal": "Backend Software Engineer Python REST APIs databases SQL Docker",
+    "initial_skills": {
+      "python": 74,
+      "sql": 25,
+      "linux": 70,
+      "backend": 10,
+      "docker": 12
+    },
+    "recent_topics": [
+      "software engineering",
+      "python"
+    ]
+  }
+]

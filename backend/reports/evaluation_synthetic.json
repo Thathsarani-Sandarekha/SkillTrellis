@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "status": "synthetic_fixture_evaluated",
+  "data_origin": "synthetic_evaluation_fixture",
+  "is_real_platform_outcome": false,
+  "headline_warning": "Synthetic fixture metrics test the evaluation pipeline; they do not establish real recommendation quality or learning improvements.",
+  "model_description": "Popularity snapshot, pure TF-IDF content-only with hard eligibility rules, and live TF-IDF + fixed skill-gap policy; no learned ranker.",
+  "k": 5,
+  "input_counts": {
+    "profiles": 36,
+    "events": 108,
+    "courses": 19
+  },
+  "input_hashes_sha256": {
+    "profiles": "74d4f5a4b984980639402d1186dfe3939d28768b6fea05622b49daca9eb4752b",
+    "events": "497100406c4faf27c447d766d68b0d6244d8c08b3075f164814ce53fb9824e4e",
+    "catalog": "9fd153a6af832b1e6ff1879db087d0381b6a35b4517cce0a090d91e620eedeb4"
+  },
+  "protocol": {
+    "split": "global chronology, two next-window holdouts (validation, test)",
+    "signals": "future first completions only; no impression/non-click negatives inferred",
+    "features": "goals and initial skills known at profile creation; assessment/completion/feedback replayed only through window start",
+    "eligible_labels": "future completions whose prerequisites were met at window start",
+    "latency": "local in-process rank computation only; excludes HTTP, DB and cold startup",
+    "catalog_assumption": "all courses and prerequisite definitions frozen for the entire benchmark; no item publication timestamps",
+    "tuning": "none; fixed v1 model weights; test window not used for tuning",
+    "candidate_definition": "all courses surviving each method's candidate eligibility and relevance filtering before top-K"
+  },
+  "windows": {
+    "validation": {
+      "window_start_exclusive": "2026-01-31T23:59:59+00:00",
+      "window_end_inclusive": "2026-02-28T23:59:59+00:00",
+      "evaluated_learners": 36,
+      "available_learners": 36,
+      "excluded_future_positives_not_eligible_at_cutoff": 0,
+      "excluded_future_positives_previously_completed": 0,
+      "users_without_eligible_future_completions": 0,
+      "methods": {
+        "popularity": {
+          "precision_at_k": 0.07778,
+          "recall_at_k": 0.38889,
+          "ndcg_at_k": 0.18385,
+          "candidate_recall": 1.0,
+          "catalog_coverage": 0.69231,
+          "intra_list_diversity": 0.9543,
+          "p50_latency_ms": 0.019,
+          "p95_latency_ms": 0.028,
+          "cold_start": {
+            "users": 12,
+            "recall_at_k": 0.16667,
+            "ndcg_at_k": 0.08333
+          }
+        },
+        "content_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 0.78209,
+          "candidate_recall": 1.0,
+          "catalog_coverage": 0.92308,
+          "intra_list_diversity": 0.92939,
+          "p50_latency_ms": 0.392,
+          "p95_latency_ms": 0.46,
+          "cold_start": {
+            "users": 12,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 0.78209
+          }
+        },
+        "content_plus_skill_gap": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 0.74551,
+          "candidate_recall": 1.0,
+          "catalog_coverage": 0.76923,
+          "intra_list_diversity": 0.92977,
+          "p50_latency_ms": 0.469,
+          "p95_latency_ms": 0.516,
+          "cold_start": {
+            "users": 12,
+            "recall_at_k": 1.0,
+            "ndcg_at_k": 0.74358
+          }
+        }
+      }
+    },
+    "test": {
+      "window_start_exclusive": "2026-02-28T23:59:59+00:00",
+      "window_end_inclusive": "2026-03-31T23:59:59+00:00",
+      "evaluated_learners": 36,
+      "available_learners": 36,
+      "excluded_future_positives_not_eligible_at_cutoff": 0,
+      "excluded_future_positives_previously_completed": 0,
+      "users_without_eligible_future_completions": 0,
+      "methods": {
+        "popularity": {
+          "precision_at_k": 0.05,
+          "recall_at_k": 0.25,
+          "ndcg_at_k": 0.10037,
+          "candidate_recall": 1.0,
+          "catalog_coverage": 0.625,
+          "intra_list_diversity": 0.97569,
+          "p50_latency_ms": 0.02,
+          "p95_latency_ms": 0.021,
+          "cold_start": {
+            "users": 0,
+            "recall_at_k": null,
+            "ndcg_at_k": null
+          }
+        },
+        "content_only": {
+          "precision_at_k": 0.2,
+          "recall_at_k": 1.0,
+          "ndcg_at_k": 0.63306,
+          "candidate_recall": 1.0,
+          "catalog_coverage": 1.0,
+          "intra_list_diversity": 0.93654,
+          "p50_latency_ms": 0.395,
+          "p95_latency_ms": 0.466,
+          "cold_start": {
+            "users": 0,
+            "recall_at_k": null,
+            "ndcg_at_k": null
+          }
+        },
+        "content_plus_skill_gap": {
+          "precision_at_k": 0.19444,
+          "recall_at_k": 0.97222,
+          "ndcg_at_k": 0.69979,
+          "candidate_recall": 1.0,
+          "catalog_coverage": 1.0,
+          "intra_list_diversity": 0.93342,
+          "p50_latency_ms": 0.479,
+          "p95_latency_ms": 0.577,
+          "cold_start": {
+            "users": 0,
+            "recall_at_k": null,
+            "ndcg_at_k": null
+          }
+        }
+      }
+    }
+  }
+}

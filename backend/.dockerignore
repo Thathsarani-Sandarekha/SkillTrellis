@@ -1,0 +1,12 @@
+__pycache__
+.pytest_cache
+*.db
+.env
+# Avoid inadvertently distributing operator-supplied learner records or pickle files
+data/external
+models
+.env.*
+*.db-*
+mlruns
+mlartifacts
+reports/cf_*.json

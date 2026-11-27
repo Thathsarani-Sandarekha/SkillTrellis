@@ -1,0 +1,4 @@
+[
+  {"id":"maya","display_name":"Maya (demo)","goal":"AI Engineer artificial intelligence machine learning Python data science SQL statistics","skills":{"python":85,"sql":35,"statistics":30,"pandas":20,"machine learning":10,"mlops":0,"llm":15,"retrieval":0},"completed":["python-basics"],"recent_topics":["python"]},
+  {"id":"jordan","display_name":"Jordan (demo)","goal":"Cloud Engineer AWS cloud computing Linux networking infrastructure deployment devops","skills":{"linux":80,"networking":65,"cloud":30,"aws":25,"docker":10,"deployment":0,"python":40},"completed":["linux-basics","networking-basics"],"recent_topics":["cloud computing"]}
+]

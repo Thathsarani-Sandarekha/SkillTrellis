@@ -1,0 +1,312 @@
+[
+  {
+    "id": "python-basics",
+    "title": "Python Programming Foundations",
+    "description": "Core Python syntax variables functions and programming practice",
+    "topics": [
+      "python",
+      "programming"
+    ],
+    "skills": [
+      "python"
+    ],
+    "prerequisites": {},
+    "difficulty": "beginner"
+  },
+  {
+    "id": "sql-basics",
+    "title": "SQL Fundamentals for Analysts",
+    "description": "Relational databases SELECT joins SQL query practice",
+    "topics": [
+      "sql",
+      "data science"
+    ],
+    "skills": [
+      "sql"
+    ],
+    "prerequisites": {},
+    "difficulty": "beginner"
+  },
+  {
+    "id": "stats-foundations",
+    "title": "Statistics for Data Science",
+    "description": "Probability distributions variance statistical inference and experiments",
+    "topics": [
+      "statistics",
+      "data science",
+      "machine learning"
+    ],
+    "skills": [
+      "statistics"
+    ],
+    "prerequisites": {},
+    "difficulty": "beginner"
+  },
+  {
+    "id": "pandas-data",
+    "title": "Practical Data Analysis with Pandas",
+    "description": "Dataframes Python pandas data cleaning and exploratory analysis",
+    "topics": [
+      "python",
+      "data science",
+      "analysis"
+    ],
+    "skills": [
+      "pandas"
+    ],
+    "prerequisites": {
+      "python": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "sql-analytics",
+    "title": "SQL for Analytics",
+    "description": "Advanced SQL joins window functions business analytics",
+    "topics": [
+      "sql",
+      "data science"
+    ],
+    "skills": [
+      "sql"
+    ],
+    "prerequisites": {
+      "sql": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "ml-foundations",
+    "title": "Machine Learning Fundamentals",
+    "description": "Supervised learning classification regression model evaluation with Python",
+    "topics": [
+      "machine learning",
+      "ai engineer",
+      "data science"
+    ],
+    "skills": [
+      "machine learning"
+    ],
+    "prerequisites": {
+      "python": 60,
+      "statistics": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "mlops",
+    "title": "ML Engineering and MLOps",
+    "description": "Serving machine learning models pipelines experiment tracking and monitoring",
+    "topics": [
+      "machine learning",
+      "ai engineer",
+      "mlops"
+    ],
+    "skills": [
+      "mlops"
+    ],
+    "prerequisites": {
+      "machine learning": 60,
+      "python": 60
+    },
+    "difficulty": "advanced"
+  },
+  {
+    "id": "llm-apps",
+    "title": "Building LLM Applications",
+    "description": "Build artificial intelligence applications using large language models and APIs",
+    "topics": [
+      "ai engineer",
+      "llm",
+      "python"
+    ],
+    "skills": [
+      "llm"
+    ],
+    "prerequisites": {
+      "python": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "rag-systems",
+    "title": "Retrieval-Augmented Generation Systems",
+    "description": "Information retrieval search and grounded AI systems with embeddings",
+    "topics": [
+      "ai engineer",
+      "llm",
+      "retrieval"
+    ],
+    "skills": [
+      "retrieval"
+    ],
+    "prerequisites": {
+      "python": 60,
+      "llm": 60
+    },
+    "difficulty": "advanced"
+  },
+  {
+    "id": "linux-basics",
+    "title": "Linux Command Line Foundations",
+    "description": "Linux terminal shell permissions and system operations",
+    "topics": [
+      "linux",
+      "cloud engineer"
+    ],
+    "skills": [
+      "linux"
+    ],
+    "prerequisites": {},
+    "difficulty": "beginner"
+  },
+  {
+    "id": "networking-basics",
+    "title": "Computer Networking Essentials",
+    "description": "IP addressing DNS HTTP networks and routing fundamentals",
+    "topics": [
+      "networking",
+      "cloud engineer"
+    ],
+    "skills": [
+      "networking"
+    ],
+    "prerequisites": {},
+    "difficulty": "beginner"
+  },
+  {
+    "id": "cloud-intro",
+    "title": "Cloud Computing Foundations",
+    "description": "Cloud computing infrastructure virtualization and shared responsibility",
+    "topics": [
+      "cloud computing",
+      "cloud engineer"
+    ],
+    "skills": [
+      "cloud"
+    ],
+    "prerequisites": {},
+    "difficulty": "beginner"
+  },
+  {
+    "id": "aws-fundamentals",
+    "title": "AWS Practitioner Fundamentals",
+    "description": "Amazon Web Services identity compute storage and networking",
+    "topics": [
+      "aws",
+      "cloud computing",
+      "cloud engineer"
+    ],
+    "skills": [
+      "aws"
+    ],
+    "prerequisites": {
+      "cloud": 60
+    },
+    "difficulty": "beginner"
+  },
+  {
+    "id": "docker",
+    "title": "Docker and Container Basics",
+    "description": "Build container images Dockerfiles volumes and local services",
+    "topics": [
+      "docker",
+      "cloud computing",
+      "devops"
+    ],
+    "skills": [
+      "docker"
+    ],
+    "prerequisites": {
+      "linux": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "aws-deployment",
+    "title": "Deploying Applications on AWS",
+    "description": "Deploy secure applications with cloud networking IAM and containers",
+    "topics": [
+      "aws",
+      "cloud engineer",
+      "devops"
+    ],
+    "skills": [
+      "deployment"
+    ],
+    "prerequisites": {
+      "aws": 60,
+      "docker": 60
+    },
+    "difficulty": "advanced"
+  },
+  {
+    "id": "fastapi",
+    "title": "Python Backend APIs with FastAPI",
+    "description": "Backend web development with Python FastAPI and REST",
+    "topics": [
+      "python",
+      "backend",
+      "software engineering"
+    ],
+    "skills": [
+      "backend"
+    ],
+    "prerequisites": {
+      "python": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "cloud-networking",
+    "title": "Cloud Networking Fundamentals",
+    "description": "Virtual private clouds routing DNS load balancers and network connectivity for cloud platforms",
+    "topics": [
+      "networking",
+      "cloud computing",
+      "cloud engineer"
+    ],
+    "skills": [
+      "cloud networking"
+    ],
+    "prerequisites": {
+      "networking": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "devops-tools",
+    "title": "DevOps and CI/CD Essentials",
+    "description": "Continuous integration deployment automation and developer operations workflows",
+    "topics": [
+      "cloud engineer",
+      "devops",
+      "deployment"
+    ],
+    "skills": [
+      "devops"
+    ],
+    "prerequisites": {
+      "linux": 60
+    },
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "iac-intro",
+    "title": "Infrastructure as Code Basics",
+    "description": "Provision cloud computing infrastructure with declarative configuration and Terraform",
+    "topics": [
+      "cloud engineer",
+      "cloud computing",
+      "devops"
+    ],
+    "skills": [
+      "infrastructure as code"
+    ],
+    "prerequisites": {
+      "linux": 60,
+      "networking": 60
+    },
+    "difficulty": "intermediate"
+  }
+]

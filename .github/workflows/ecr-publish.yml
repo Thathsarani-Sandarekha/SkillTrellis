@@ -1,0 +1,44 @@
+name: Publish demo images to ECR (manual only)
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type PUBLISH to authorize registry upload'
+        required: true
+        type: string
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: ${{ inputs.confirm == 'PUBLISH' }}
+    runs-on: ubuntu-latest
+    environment: aws-artifact-publish
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      BACKEND_REPO: ${{ vars.ECR_BACKEND_REPO }}
+      FRONTEND_REPO: ${{ vars.ECR_FRONTEND_REPO }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r backend/requirements.txt
+      - run: python -m pytest -q
+        working-directory: backend
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ECR_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+      - uses: aws-actions/amazon-ecr-login@v2
+        id: login
+      - name: Build and push SHA-tagged images (no ECS deployment)
+        env:
+          REGISTRY: ${{ steps.login.outputs.registry }}
+        run: |
+          set -euo pipefail
+          : "${BACKEND_REPO:?Set ECR_BACKEND_REPO}" "${FRONTEND_REPO:?Set ECR_FRONTEND_REPO}"
+          docker build -t "$REGISTRY/$BACKEND_REPO:$GITHUB_SHA" backend
+          docker build --build-arg NEXT_PUBLIC_API_BASE_URL=/api/v1 -t "$REGISTRY/$FRONTEND_REPO:$GITHUB_SHA" frontend
+          docker push "$REGISTRY/$BACKEND_REPO:$GITHUB_SHA"
+          docker push "$REGISTRY/$FRONTEND_REPO:$GITHUB_SHA"
