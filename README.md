@@ -138,12 +138,6 @@ The historical enrollment experiment uses a deterministic 5% sample of [MOOCCube
 
 **48.4% relative improvement in test NDCG@5** over the popularity baseline. Temporal splits, frozen training features and catalog-aware evaluation reduce leakage. These results predict enrollments among training-known courses; 20,125 new-course positives were excluded from the test metric. The public-data model and the live SkillTrellis catalog are evaluated separately. Synthetic business records and simulated purchases support product demonstration, not measured commercial outcomes.
 
-<details><summary>MLflow experiment</summary>
-
-![SkillTrellis MLflow experiment](docs/screenshots/mlflow-experiment.png)
-
-</details>
-
 **61 backend tests passed, 1 opt-in PostgreSQL test skipped** in the latest regression run. Frontend TypeScript and Next.js production build checks were also completed. Run the checks and reproduce the synthetic benchmark from `backend/`:
 
 ```bash
